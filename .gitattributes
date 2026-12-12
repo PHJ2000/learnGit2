@@ -1,0 +1,17 @@
+*.ts text eol=lf
+*.tsx text eol=lf
+*.mjs text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.py text eol=lf
+*.woff2 binary
+*.png binary
+*.txt text eol=lf
+*.json text eol=lf
+*.pyz binary
+Itgi.html linguist-generated=true
+itgi/cases.json linguist-generated=true
+
+# Literal seven-character markers are sample data in these two files.
+examples/meeting.txt conflict-marker-size=16
+examples/config.txt conflict-marker-size=16

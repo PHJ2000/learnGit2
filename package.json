@@ -1,0 +1,33 @@
+{
+  "name": "itgi-merge-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Git 병합 충돌 실습과 오프라인 텍스트 해결 도구",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "license": "Apache-2.0",
+  "scripts": {
+    "cases": "python3 -m tools.generate",
+    "build": "tsc --noEmit && node tools/build.mjs && python3 -m tools.package --cli",
+    "check": "tsc --noEmit && node tools/build.mjs --check && python3 -m tools.package --check",
+    "test": "npm run check && node --test work/tests/*.test.mjs && python3 -m unittest discover -s tests -p 'test_*.py'",
+    "browser": "node tests/browser.mjs",
+    "package": "npm test && python3 -m tools.package"
+  },
+  "dependencies": {
+    "fflate": "0.8.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@types/node": "22.20.8",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "esbuild": "0.28.2",
+    "playwright": "1.66.0",
+    "typescript": "7.0.2"
+  }
+}

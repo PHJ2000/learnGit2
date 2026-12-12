@@ -1,0 +1,10 @@
+[app]
+name = "itgi"
+<<<<<<< HEAD
+language = "ko"
+||||||| base
+language = "en"
+=======
+language = "ja"
+>>>>>>> locale
+theme = "system"
